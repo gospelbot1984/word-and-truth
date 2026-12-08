@@ -710,3 +710,24 @@ footer {
     flex-direction: column;
   }
 }
+
+/* Left-align Bible study responses */
+.assistant-message {
+  text-align: left !important;
+}
+
+.assistant-message > span {
+  display: block;
+  text-align: center !important;
+}
+
+.assistant-message p,
+.assistant-message h1,
+.assistant-message h2,
+.assistant-message h3,
+.assistant-message ul,
+.assistant-message ol,
+.assistant-message li,
+.assistant-message blockquote {
+  text-align: left !important;
+}
