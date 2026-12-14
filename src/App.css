@@ -731,3 +731,51 @@ footer {
 .assistant-message blockquote {
   text-align: left !important;
 }
+/* WORD & TRUTH - MOBILE SCREEN FIX */
+
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.app,
+.study-app,
+.study-main,
+.study-content,
+.conversation {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.study-app {
+  width: 100%;
+  grid-template-columns: minmax(0, 270px) minmax(0, 1fr);
+}
+
+@media (max-width: 800px) {
+  .study-app {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .study-main {
+    width: 100%;
+  }
+
+  .study-content {
+    width: 100%;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .study-composer {
+    width: calc(100% - 30px);
+    max-width: 760px;
+  }
+}
